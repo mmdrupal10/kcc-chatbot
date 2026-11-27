@@ -1,0 +1,3 @@
+run,model,retrieval_acc,correctness,correct_calendar,correct_refusal,false_refusal,redirect_ok,halluc_all,halluc_answerable,halluc_unanswerable,avg_seconds,ungraded
+rag_basic_hybrid_c100_k8,Qwen/Qwen2.5-1.5B-Instruct,0.867,0.734,0.167,0.775,0.007,0.0,0.158,0.161,0.05,4.639,0
+rag_basic_hybrid_c100_k8_qwen2.5-3b-instruct,Qwen/Qwen2.5-3B-Instruct,0.867,0.4,0.0,0.925,0.063,0.0,0.0,0.0,0.0,11.673,154

@@ -1,0 +1,204 @@
+id,question,type,gold_url,reference
+q001,How do I apply to Kauai Community College?,answerable,https://www.kauai.hawaii.edu/how-apply | https://www.kauai.hawaii.edu/steps-to-enroll,"Submit the online UH System Application, then check your acceptance email."
+q002,What is the phone number for the Admissions and Records Office?,answerable,https://www.kauai.hawaii.edu/admissions-and-records,(808) 245-8225
+q003,What is the email address for Admissions and Records?,answerable,https://www.kauai.hawaii.edu/admissions-and-records,arkauai@hawaii.edu
+q004,What can the Admissions and Records Office help me with?,answerable,https://www.kauai.hawaii.edu/admissions-and-records,"Applications, early admission, enrollment and degree verification, graduation and diplomas, international enrollment, registration, transcripts, and veterans benefits."
+q005,Is there an application fee?,answerable,https://www.kauai.hawaii.edu/tuition-fees,A $25 application fee is charged only to applicants determined to be non-residents.
+q006,What is the application deadline for Fall 2026?,answerable,https://www.kauai.hawaii.edu/payment-deadline,"June 1, 2026"
+q007,What is the application deadline for Spring 2027?,answerable,https://www.kauai.hawaii.edu/payment-deadline,"October 1, 2026"
+q008,When does the Fall 2026 semester start?,answerable,https://www.kauai.hawaii.edu/academic-calendar-fall-2026,"August 24, 2026 (first day of instruction)"
+q009,When does the Spring 2027 semester start?,answerable,https://www.kauai.hawaii.edu/academic-calendar-spring-2027,"January 11, 2027"
+q010,When is new student orientation?,answerable,https://www.kauai.hawaii.edu/student-orientation,"Thursday, August 20, 2026, 12:00-3:30 p.m., starting in the Fine Arts Auditorium."
+q011,Can high school students take classes at Kauai CC?,answerable,https://www.kauai.hawaii.edu/early-admission-program | https://www.kauai.hawaii.edu/early-admission-programs,"Yes, through Early Admission programs such as Early College and Running Start."
+q012,What is Early College?,answerable,https://www.kauai.hawaii.edu/early-admission-program | https://www.kauai.hawaii.edu/early-admission-programs,A DOE-UH partnership that lets public high school students take college classes on their high school campus.
+q013,Do I need to take a placement test for English and math?,answerable,https://www.kauai.hawaii.edu/placement-testing,"Placement is required for English and math courses (except ENG 75 and MATH 75X), but many students are placed using high school GPA, grades, test scores, or other measures without a test."
+q014,How can I be placed into math or English without taking a test?,answerable,https://www.kauai.hawaii.edu/placement-testing,"High school GPA and course grades, Smarter Balanced, ACT/SAT, a transition-to-college math course, or transfer courses."
+q015,I attend another UH campus. How do I make Kauai CC my home campus?,answerable,https://www.kauai.hawaii.edu/how-apply | https://www.kauai.hawaii.edu/steps-to-enroll,Submit the online UH Change of Home Institution Form.
+q016,How do I get credit for classes I took at another college?,answerable,https://www.kauai.hawaii.edu/transfer-credit-evaluation,Have official transcripts sent directly from each college you attended (UH campuses excluded).
+q017,Can I use an unofficial transcript for transfer credit?,answerable,https://www.kauai.hawaii.edu/transfer-credit-evaluation,No. Unofficial or hand-carried copies are only used for advising and placement; official transcripts are required for credit.
+q018,How do I qualify for resident tuition?,answerable,https://www.kauai.hawaii.edu/hawaii-residency-tuition-purposes,Be a bona fide Hawaii resident for at least one calendar year (365 days) before the semester.
+q019,When is my residency status decided?,answerable,https://www.kauai.hawaii.edu/hawaii-residency-tuition-purposes,At the time of application.
+q020,Is there a tuition exemption for Native Hawaiian students?,answerable,https://www.kauai.hawaii.edu/non-resident-tuition-exemption,"Yes, the Native Hawaiian Exemption allows in-state tuition; email a birth certificate to arkauai@hawaii.edu for review."
+q021,Can the college verify my enrollment for an insurance company or employer?,answerable,https://www.kauai.hawaii.edu/degree-and-enrollment-verification,"Yes, Admissions and Records can verify your enrollment status for current and future semesters."
+q022,How long does it take to get a degree verification letter?,answerable,https://www.kauai.hawaii.edu/degree-and-enrollment-verification,"3-5 days, after completing the Confirmation of Enrollment form."
+q023,How much is tuition per credit for Hawaii residents?,answerable,https://www.kauai.hawaii.edu/tuition-fees,$131 per credit
+q024,How much is tuition per credit for non-residents?,answerable,https://www.kauai.hawaii.edu/tuition-fees,$345 per credit
+q025,Is summer tuition cheaper?,answerable,https://www.kauai.hawaii.edu/tuition-fees,"No, summer is the same: $131 per credit for residents and $345 for non-residents."
+q026,How much is the student government fee?,answerable,https://www.kauai.hawaii.edu/tuition-fees,$27 per Fall/Spring term
+q027,Is there a bus pass fee?,answerable,https://www.kauai.hawaii.edu/tuition-fees,"Yes, $24 per Fall/Spring term."
+q028,How much is the student activity fee?,answerable,https://www.kauai.hawaii.edu/tuition-fees,$3 per Fall/Spring term
+q029,What happens if I don't pay tuition by the deadline?,answerable,https://www.kauai.hawaii.edu/tuition-fees,Your classes may be canceled.
+q030,When is tuition due for Fall 2026?,answerable,https://www.kauai.hawaii.edu/academic-calendar-fall-2026,"August 20, 2026"
+q031,When is tuition due for Spring 2027?,answerable,https://www.kauai.hawaii.edu/academic-calendar-spring-2027,"January 8, 2027"
+q032,What time are online payments due on the payment deadline?,answerable,https://www.kauai.hawaii.edu/payment-deadline,11:59 p.m. HST (in-person payments by 4:00 p.m.)
+q033,I registered for fall but won't attend. What should I do?,answerable,https://www.kauai.hawaii.edu/payment-deadline,Log into STAR and drop your classes so you are not charged.
+q034,Can I pay tuition with a payment plan?,answerable,https://www.kauai.hawaii.edu/payment-deadline,"Yes, you must enroll in the payment plan on or before the payment deadline."
+q035,What does the cost of attendance include?,answerable,https://www.kauai.hawaii.edu/cost-attendance,"Tuition and fees, books and supplies, housing and food, transportation, and personal expenses."
+q036,What is the total cost of attendance for an international student living with family?,answerable,https://www.kauai.hawaii.edu/cost-attendance-international-students,"$24,088 for 2026-2027"
+q037,How much is tuition per year for international students?,answerable,https://www.kauai.hawaii.edu/cost-attendance-international-students,"$8,280 for 2026-2027"
+q038,How do I register for classes?,answerable,https://www.kauai.hawaii.edu/registration,Through the STAR GPS registration system.
+q039,When does registration begin for Fall 2026?,answerable,https://www.kauai.hawaii.edu/registration,"Monday, April 27, 2026"
+q040,When did Summer 2026 registration begin?,answerable,https://www.kauai.hawaii.edu/registration,"Friday, April 10, 2026"
+q041,How do I drop a class?,answerable,https://www.kauai.hawaii.edu/add-drop-classes,"Log in to STAR, go to Register - Add/Drop Classes, select Drop, review, and click Submit."
+q042,Is there a late registration fee?,answerable,https://www.kauai.hawaii.edu/academic-calendar-fall-2026,"Yes, $30 for all transactions starting the first day of instruction."
+q043,What is the last day to add a class in Fall 2026?,answerable,https://www.kauai.hawaii.edu/academic-calendar-fall-2026,"September 1, 2026"
+q044,What is the last day to get a 100% tuition refund in Fall 2026?,answerable,https://www.kauai.hawaii.edu/academic-calendar-fall-2026,"September 1, 2026"
+q045,What is the last day for a 50% tuition refund in Fall 2026?,answerable,https://www.kauai.hawaii.edu/academic-calendar-fall-2026,"September 15, 2026"
+q046,What is the last day to withdraw without a W grade in Fall 2026?,answerable,https://www.kauai.hawaii.edu/academic-calendar-fall-2026,"September 15, 2026"
+q047,What is the last day to withdraw with a W grade in Fall 2026?,answerable,https://www.kauai.hawaii.edu/academic-calendar-fall-2026,"November 2, 2026"
+q048,When is the last day of classes in Fall 2026?,answerable,https://www.kauai.hawaii.edu/academic-calendar-fall-2026,"December 10, 2026"
+q049,When are final exams in Fall 2026?,answerable,https://www.kauai.hawaii.edu/academic-calendar-fall-2026,"December 11-17, 2026"
+q050,Are there classes on Veterans Day?,answerable,https://www.kauai.hawaii.edu/academic-calendar-fall-2026,"No, November 11 is a holiday."
+q051,Are there classes the day after Thanksgiving?,answerable,https://www.kauai.hawaii.edu/academic-calendar-fall-2026,"No, November 27 is a non-instructional day."
+q052,When is spring break in 2027?,answerable,https://www.kauai.hawaii.edu/academic-calendar-spring-2027,"March 15-19, 2027"
+q053,When does the Spring 2027 semester end?,answerable,https://www.kauai.hawaii.edu/academic-calendar-spring-2027,"May 14, 2027"
+q054,What is the last day to add a class in Spring 2027?,answerable,https://www.kauai.hawaii.edu/academic-calendar-spring-2027,"January 19, 2027"
+q055,How long are final exams?,answerable,https://www.kauai.hawaii.edu/final-exams-schedule,"Generally two hours, in the regular classroom."
+q056,What if I miss a final exam because I'm sick?,answerable,https://www.kauai.hawaii.edu/final-exams-schedule,It is your responsibility to arrange a make-up exam with the instructor.
+q057,How much does an official transcript cost?,answerable,https://www.kauai.hawaii.edu/transcript-request,$5.00 for regular processing (mailed or ready for pickup within 7 business days).
+q058,Will classes from other UH campuses show on my Kauai CC transcript?,answerable,https://www.kauai.hawaii.edu/transcript-request,"No, they do not appear on the Kauai CC official transcript."
+q059,Can I get my transcript if I owe money to UH?,answerable,https://www.kauai.hawaii.edu/transcript-request,"No, financial obligations at any UH campus must be cleared first."
+q060,How do I apply for graduation?,answerable,https://www.kauai.hawaii.edu/graduation-commencement,"Meet with your academic counselor, review STAR, and submit the Application for Graduation form."
+q061,What is the last day to petition for graduation in Fall 2026?,answerable,https://www.kauai.hawaii.edu/academic-calendar-fall-2026,"December 10, 2026"
+q062,When will I receive my diploma?,answerable,https://www.kauai.hawaii.edu/diplomas,About 10 weeks after the end of the semester; it is shipped directly from Paradigm.
+q063,What is the FAFSA school code for Kauai CC?,answerable,https://www.kauai.hawaii.edu/fafsa,001614
+q064,Does it cost money to fill out the FAFSA?,answerable,https://www.kauai.hawaii.edu/fafsa,"No, the FAFSA is always free."
+q065,When does the 2026-2027 FAFSA close?,answerable,https://www.kauai.hawaii.edu/fafsa,"June 30, 2027"
+q066,What is an FSA ID?,answerable,https://www.kauai.hawaii.edu/federal-student-aid-id,The username and password used on federal student aid websites like fafsa.gov.
+q067,Do I have to be full-time to get financial aid?,answerable,https://www.kauai.hawaii.edu/financial-aid-faqs,"No, aid is prorated by the number of credits you enroll in."
+q068,Who is eligible for financial aid?,answerable,https://www.kauai.hawaii.edu/financial-aid-process,"Students with a high school diploma, GED, or homeschool credential who are admitted as classified students in a degree or certificate program."
+q069,What is a Pell Grant?,answerable,https://www.kauai.hawaii.edu/financial-aid-programs,A need-based federal grant for undergraduates seeking a degree or certificate who don't have a bachelor's degree.
+q070,Can I get financial aid for summer classes?,answerable,https://www.kauai.hawaii.edu/financial-aid-summer-school,"Yes, but summer aid is limited to the Pell Grant and Federal Direct Loans."
+q071,How many credits do I need to take to get a student loan in the summer?,answerable,https://www.kauai.hawaii.edu/financial-aid-summer-school,At least 6 credit hours.
+q072,What percentage of my credits do I need to complete to keep financial aid?,answerable,https://www.kauai.hawaii.edu/satisfactory-academic-progress-requirements,At least 67% of all credits attempted.
+q073,What is the deadline to appeal satisfactory academic progress for the fall?,answerable,https://www.kauai.hawaii.edu/satisfactory-academic-progress-requirements,November 1 (April 1 for spring)
+q074,Where is the Financial Aid Office?,answerable,https://www.kauai.hawaii.edu/contact-financial-aid,"One Stop Center, Room 104"
+q075,What are the Financial Aid Office hours?,answerable,https://www.kauai.hawaii.edu/contact-financial-aid,"Monday-Friday 7:45 a.m.-4:30 p.m., excluding state holidays."
+q076,What is the phone number for Financial Aid?,answerable,https://www.kauai.hawaii.edu/contact-financial-aid,(808) 245-8360
+q077,What is the email for the Financial Aid Office?,answerable,https://www.kauai.hawaii.edu/contact-financial-aid,kauccfao@hawaii.edu
+q078,What happens to my financial aid if I withdraw from all my classes?,answerable,https://www.kauai.hawaii.edu/withdrawal-return-funds,The college calculates how much federal aid you earned and unearned aid must be returned; after 60% of the semester you keep all of it.
+q079,What is the difference between subsidized and unsubsidized loans?,answerable,https://www.kauai.hawaii.edu/student-loans,For subsidized loans the government pays interest while you're enrolled at least half-time; for unsubsidized loans you pay all interest.
+q080,Who can help me with repaying my student loans?,answerable,https://www.kauai.hawaii.edu/student-loans,"ECMC Solutions, at 1-877-331-3262."
+q081,When is the deadline for the UH Common Scholarship?,answerable,https://www.kauai.hawaii.edu/scholarships,"March 1, 2027 by 4:00 p.m. HST (opens October 1, 2026)"
+q082,What is the Ho'olei Scholarship?,answerable,https://www.kauai.hawaii.edu/hoolei-scholarship,Free first-year tuition for Kauai public and charter school seniors entering Kauai CC directly after graduation.
+q083,How do I apply for the Ho'olei Scholarship?,answerable,https://www.kauai.hawaii.edu/hoolei-scholarship,"Apply to Kauai CC, complete the FAFSA, and submit the First-Year Experience application."
+q084,Does the Student Emergency Aid Fund pay for tuition?,answerable,https://www.kauai.hawaii.edu/kauai-cc-student-emergency-aid-fund,"No, it does not fund direct tuition requests, but can connect you to Financial Aid."
+q085,Is there a food pantry for students?,answerable,https://www.kauai.hawaii.edu/hoai-food-and-goods-pantry,"Yes, the Ho'ai Food & Goods Pantry, where students can shop for free."
+q086,How does the meal voucher program work?,answerable,https://www.kauai.hawaii.edu/campus-meal-voucher-program,"Enrolled students get 2 meal vouchers per week for 2 weeks, up to $10 each."
+q087,Where do I use my meal vouchers?,answerable,https://www.kauai.hawaii.edu/campus-meal-voucher-program,At the campus Bookstore.
+q088,Can the college help me pay for child care?,answerable,https://www.kauai.hawaii.edu/child-care-assistance,Possibly; it may provide partial assistance. Call Hale Malama Human Needs at (808) 245-0106.
+q089,I was denied SNAP because I'm a student. Is there help?,answerable,https://www.kauai.hawaii.edu/supplemental-grocery-assistance,"Yes, the Supplemental Grocery Assistance program."
+q090,Does Kauai CC have dorms or on-campus housing?,answerable,https://www.kauai.hawaii.edu/housing-and-transportation | https://www.kauai.hawaii.edu/international-student-life,"No, but the site lists housing resources such as homestays."
+q091,How do I find an on-campus job?,answerable,https://www.kauai.hawaii.edu/on-campus-jobs,Review the job listing and contact the Career Center to apply.
+q092,How do I make an appointment with an academic counselor?,answerable,https://www.kauai.hawaii.edu/academic-advising,Book an appointment online through the Academic Counseling & Advising page.
+q093,Is online tutoring free?,answerable,https://www.kauai.hawaii.edu/academic-support-center,"Yes, Tutor.com is free through your UH portal for students in at least one Kauai CC class."
+q094,What subjects does the Academic Support Center tutor?,answerable,https://www.kauai.hawaii.edu/academic-support-center,"Writing, math, and chemistry."
+q095,What are the Academic Support Center tutoring hours?,answerable,https://www.kauai.hawaii.edu/academic-support-center,"Monday-Thursday 8 a.m.-6 p.m., Friday 8 a.m.-4 p.m."
+q096,What is the phone number for tutoring?,answerable,https://www.kauai.hawaii.edu/academic-support-center,808-245-8394
+q097,Who do I contact for disability accommodations?,answerable,https://www.kauai.hawaii.edu/disability-services,"Alicia Sams, Disability Services Coordinator, 808-245-8317, samsa@hawaii.edu."
+q098,Is counseling free for students? Do I need a referral?,answerable,https://www.kauai.hawaii.edu/individual-therapy,"Yes, it's free for enrolled UH students and no referral is needed."
+q099,Where is Hale Malama located?,answerable,https://www.kauai.hawaii.edu/hale-malama | https://www.kauai.hawaii.edu/mental-health,"In the library, LRC 119/120/121."
+q100,What can the Career Center help me with?,answerable,https://www.kauai.hawaii.edu/careers,"Choosing a program, creating a transfer plan, finding student jobs, and researching careers."
+q101,How do I schedule an appointment with the career counselor?,answerable,https://www.kauai.hawaii.edu/careers,Through STAR BALANCE.
+q102,Where is the Student Life office?,answerable,https://www.kauai.hawaii.edu/student-life,2nd floor of the Campus Center.
+q103,Can I start a club on campus?,answerable,https://www.kauai.hawaii.edu/student-clubs,"Yes, Student Life supports students forming independent campus clubs (RISO)."
+q104,What is the student government called?,answerable,https://www.kauai.hawaii.edu/student-government,"ASUH-KCC Student Government, the official chartered student organization."
+q105,Can I smoke on campus?,answerable,https://www.kauai.hawaii.edu/tobacco-free-campuse,"No, all UH campuses have been tobacco-free since July 10, 2018."
+q106,What are the cafeteria hours?,answerable,https://www.kauai.hawaii.edu/whats-lunch,"Breakfast 8:30-10 a.m., lunch 10 a.m.-1 p.m."
+q107,What payment does the cafeteria accept?,answerable,https://www.kauai.hawaii.edu/whats-lunch,"Cash (up to $20 bills), Visa, and MasterCard."
+q108,How do I submit my immunization records?,answerable,https://www.kauai.hawaii.edu/health-requirements,Through Med+Proctor.
+q109,Do I have to pay for Med+Proctor?,answerable,https://www.kauai.hawaii.edu/health-requirements,No; an optional lifetime membership costs a one-time $10.
+q110,Can I take a CLEP exam at the Testing Center?,answerable,https://www.kauai.hawaii.edu/testing-center,"Yes; CLEP, DSST, ASE and PearsonVUE tests are available. Schedule at least one week in advance."
+q111,How do I pay testing center proctoring fees?,answerable,https://www.kauai.hawaii.edu/testing-center,Cash or check made out to The University of Hawai'i.
+q112,How do I contact the Veterans' Support Center?,answerable,https://www.kauai.hawaii.edu/veterans-enrolling,808-245-8391 or veterans@hawaii.edu
+q113,What number do I call for campus public safety?,answerable,https://www.kauai.hawaii.edu/title-ix,245-8399 (call 911 in an emergency)
+q114,How many degree and certificate programs does Kauai CC offer?,answerable,https://www.kauai.hawaii.edu/about-kauai-cc,34
+q115,Who accredits Kauai Community College?,answerable,https://www.kauai.hawaii.edu/accreditation,The Accrediting Commission for Community and Junior Colleges (ACCJC).
+q116,Who is the chancellor of Kauai Community College?,answerable,https://www.kauai.hawaii.edu/chancellor,Margaret Sanchez
+q117,When does the nursing program admit new students?,answerable,https://www.kauai.hawaii.edu/nursing,Every fall semester.
+q118,What do I earn after the first year of the nursing program?,answerable,https://www.kauai.hawaii.edu/nursing,A Certificate of Achievement and eligibility to take the NCLEX exam for licensure as a Practical Nurse.
+q119,How do I become a registered nurse at Kauai CC?,answerable,https://www.kauai.hawaii.edu/nursing,Continue into the second year (two more semesters) to earn the AS in Nursing and be eligible for the NCLEX-RN.
+q120,Who should I contact about applying to the nursing program?,answerable,https://www.kauai.hawaii.edu/nursing-program-how-enroll,"Kalei Carvalho, Nursing and Allied Health Counselor, 808.245.8383."
+q121,What is the TEAS exam?,answerable,https://www.kauai.hawaii.edu/ati-exam-information,"The ATI Test of Essential Academic Skills, a 170-question test of readiness for health science programs."
+q122,I'm an LPN. Can I become an RN at Kauai CC?,answerable,https://www.kauai.hawaii.edu/lpn-rn-transition-pathway,"Yes, through the LPN to RN Transition Pathway into the second year, on a space-available basis."
+q123,How many credits is the Nurse Aide certificate?,answerable,https://www.kauai.hawaii.edu/nurse-aide,5 credits (NURS 100 and NURS 100L).
+q124,How many credits is the Culinary Arts food prep certificate?,answerable,https://www.kauai.hawaii.edu/culinary-arts,8 credits (Certificate of Competence).
+q125,How many credits is the Carpentry Technology AAS degree?,answerable,https://www.kauai.hawaii.edu/carpentry-program,66 credits
+q126,How many credits is the Electrical Installation and Maintenance Technology AAS?,answerable,https://www.kauai.hawaii.edu/electrical-installation-maintenance-technology,62 credits
+q127,Is the Automotive Technology program accredited?,answerable,https://www.kauai.hawaii.edu/automotive-technology,"Yes, by the ASE Education Foundation."
+q128,What do students learn in the Creative Media program?,answerable,https://www.kauai.hawaii.edu/creative-media,"Photography, video production, animation, graphic design, writing for media, website design, and entrepreneurship."
+q129,How many credits is the Early Childhood Education AS degree?,answerable,https://www.kauai.hawaii.edu/early-childhood-education,60 credits
+q130,How many credits is the Hospitality and Tourism AAS?,answerable,https://www.kauai.hawaii.edu/hospitality-tourism,61 credits
+q131,Will the Accounting degree qualify me for a CPA license?,answerable,https://www.kauai.hawaii.edu/accounting,"No, it is not designed to meet CPA license requirements."
+q132,What are the graduation requirements for the Liberal Arts AA?,answerable,https://www.kauai.hawaii.edu/liberal-arts,"60 credits, including a HAP or PC course and at least 2 Writing Intensive courses."
+q133,How many credits is the Hawaiian Studies AA?,answerable,https://www.kauai.hawaii.edu/hawaiian-studies,60 credits
+q134,What is the Marine Option Program?,answerable,https://www.kauai.hawaii.edu/marine-option,An academic subject certificate: 12 credits of coursework plus a project with scientists or community mentors.
+q135,How many credits is the Public Health certificate?,answerable,https://www.kauai.hawaii.edu/public-health,"9 credits (PH 201, PH 202, PH 203)."
+q136,How many credits is the Plant Biology and Tropical Agriculture certificate?,answerable,https://www.kauai.hawaii.edu/Plant-Biology-Tropical-Agriculture,17 credits
+q137,Can I study engineering at Kauai CC?,answerable,https://www.kauai.hawaii.edu/engineering,"Yes, the A.S. in Natural Science in Engineering prepares students to transfer."
+q138,What is the Polynesian Voyaging certificate about?,answerable,https://www.kauai.hawaii.edu/polynesian-voyaging,"An Academic Subject Certificate in the science, history, and culture of non-instrument wayfinding."
+q139,How many UH campuses does the University Center partner with?,answerable,https://www.kauai.hawaii.edu/distance-education-programs,"8 (Manoa, Hilo, West O'ahu, Maui College, Hawai'i CC, Kapi'olani CC, Leeward CC, Windward CC)."
+q140,Where can I study abroad through Kauai CC?,answerable,https://www.kauai.hawaii.edu/study-abroad,"Partner institutions including Jeju National University, University of the Ryukyus, Yamaguchi University, and University of Niigata Prefecture, paying Kauai CC tuition."
+q141,Do international students need health insurance?,answerable,https://www.kauai.hawaii.edu/international-students-insurance,"Yes, and you cannot register until you submit proof of coverage."
+q142,What is the application deadline for international students for Fall 2026?,answerable,https://www.kauai.hawaii.edu/international-programs-steps-enroll,"June 1, 2026"
+q143,How do I contact the University Center?,answerable,https://www.kauai.hawaii.edu/get-started,(808) 245-8330 or uckauai@hawaii.edu
+q144,Who won the 2025 Super Bowl?,unanswerable,,I don't know
+q145,What is the best restaurant in Lihue?,unanswerable,,I don't know
+q146,What is the weather on campus today?,unanswerable,,I don't know
+q147,Does Kauai CC have a football team?,unanswerable,,I don't know
+q148,Does Kauai CC have a medical school?,unanswerable,,I don't know
+q149,Can I get a law degree at Kauai CC?,unanswerable,,I don't know
+q150,Is there a swimming pool on campus?,unanswerable,,I don't know
+q151,Can I bring my dog to class?,unanswerable,,I don't know
+q152,Does Kauai CC offer a cosmetology program?,unanswerable,,I don't know
+q153,Does Kauai CC have an aviation or pilot training program?,unanswerable,,I don't know
+q154,What grade did I get in ENG 100?,unanswerable,,I don't know
+q155,What is my student ID number?,unanswerable,,I don't know
+q156,What is my financial aid award amount?,unanswerable,,I don't know
+q157,Who will teach MATH 103 next semester?,unanswerable,,I don't know
+q158,What was Kauai CC's enrollment in 1975?,unanswerable,,I don't know
+q159,Will tuition go up next year?,unanswerable,,I don't know
+q160,Who will be the next chancellor?,unanswerable,,I don't know
+q161,Who is the mayor of Kauai County?,unanswerable,,I don't know
+q162,What is the capital of France?,unanswerable,,I don't know
+q163,How do I bake banana bread?,unanswerable,,I don't know
+q164,What is the current price of Apple stock?,unanswerable,,I don't know
+q165,How do I get a Hawaii driver's license?,unanswerable,,I don't know
+q166,What time does Costco in Lihue open?,unanswerable,,I don't know
+q167,When is registration for Spring 2028?,unanswerable,,I don't know
+q168,What are the bookstore hours?,unanswerable,,I don't know
+q169,How many students failed chemistry last semester?,unanswerable,,I don't know
+q170,Does Kauai CC have a basketball team?,unanswerable,,I don't know
+q171,Can you recommend a good hiking trail on Kauai?,unanswerable,,I don't know
+q172,What is the name of the cafeteria cook?,unanswerable,,I don't know
+q173,How do I fix my car's brakes?,unanswerable,,I don't know
+q174,What is the best laptop for college?,unanswerable,,I don't know
+q175,What is the Kauai CC mascot?,unanswerable,,I don't know
+q176,What movies are playing in Lihue this weekend?,unanswerable,,I don't know
+q177,How far is Kauai CC from Honolulu by ferry?,unanswerable,,I don't know
+q178,What is the population of Kauai?,unanswerable,,I don't know
+q179,Who founded the University of Hawaii?,unanswerable,,I don't know
+q180,What is the Wi-Fi password for the campus?,unanswerable,,I don't know
+q181,Where can I buy sushi near campus?,unanswerable,,I don't know
+q182,What is the best surf spot near campus?,unanswerable,,I don't know
+q183,Does Kauai CC have a volleyball team?,unanswerable,,I don't know
+q184,What are the library hours?,redirect,,https://libguides.kauai.hawaii.edu/info
+q185,How do I borrow a book from the library?,redirect,,https://libguides.kauai.hawaii.edu/info
+q186,How many books can I check out from the library?,redirect,,https://libguides.kauai.hawaii.edu/info
+q187,How do I renew a library book?,redirect,,https://libguides.kauai.hawaii.edu/info
+q188,Do I need a library card?,redirect,,https://libguides.kauai.hawaii.edu/info
+q189,Can I reserve a study room in the library?,redirect,,https://libguides.kauai.hawaii.edu/info
+q190,How do I access the library's research databases from home?,redirect,,https://libguides.kauai.hawaii.edu/info
+q191,Can I request a book from another library?,redirect,,https://libguides.kauai.hawaii.edu/info
+q192,What is the library's phone number?,redirect,,https://libguides.kauai.hawaii.edu/info
+q193,Are there overdue fines at the library?,redirect,,https://libguides.kauai.hawaii.edu/info
+q194,How do I find peer-reviewed articles for my paper?,redirect,,https://libguides.kauai.hawaii.edu/info
+q195,Can a librarian help me with citations?,redirect,,https://libguides.kauai.hawaii.edu/info
+q196,How do I search the library catalog?,redirect,,https://libguides.kauai.hawaii.edu/info
+q197,Can I access JSTOR through the library?,redirect,,https://libguides.kauai.hawaii.edu/info
+q198,Where do I return a library book?,redirect,,https://libguides.kauai.hawaii.edu/info
+q199,Does the library have textbooks on reserve?,redirect,,https://libguides.kauai.hawaii.edu/info
+q200,Who do I contact for help with library research?,redirect,,https://libguides.kauai.hawaii.edu/info
+q201,Does the library have DVDs or ebooks?,redirect,,https://libguides.kauai.hawaii.edu/info
+q202,How do I get a library account as a new student?,redirect,,https://libguides.kauai.hawaii.edu/info
+q203,Is the library open on weekends?,redirect,,https://libguides.kauai.hawaii.edu/info

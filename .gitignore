@@ -1,0 +1,20 @@
+# Search indexes: rebuilt automatically from pages.jsonl when a notebook runs
+data/index.faiss
+data/stores/
+data_full/stores/
+data/chunks.jsonl
+
+# Python and Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Mac
+.DS_Store
+
+# Gradio's temporary files
+.gradio/
+flagged/
+
+# Backups
+results_backup*/

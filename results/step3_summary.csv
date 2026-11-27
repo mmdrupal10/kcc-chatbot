@@ -1,0 +1,10 @@
+,no_rag,rag_basic_k4
+retrieval_acc,,0.713
+correctness,0.175,0.699
+correct_refusal,0.025,0.875
+false_refusal,0.091,0.098
+redirect_ok,0.0,0.0
+halluc_all,0.424,0.128
+halluc_answerable,0.455,0.168
+halluc_unanswerable,0.375,0.05
+avg_seconds,6.24,4.398

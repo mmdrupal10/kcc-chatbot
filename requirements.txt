@@ -1,0 +1,14 @@
+# Packages for the Kauaʻi CC chatbot (Python 3.13)
+# faiss is installed separately from conda:  conda install -c pytorch faiss-cpu
+requests            # crawling the website
+beautifulsoup4      # extracting page text
+sentence-transformers  # embeddings (all-MiniLM-L6-v2)
+rank_bm25           # BM25 keyword search
+transformers        # the language model (Qwen2.5)
+accelerate          # low-memory model loading
+torch               # runs the model (Apple GPU: mps)
+numpy
+pandas              # test set and results tables
+gradio              # the chat page
+matplotlib          # the charts in figures/
+jupyter             # the notebooks

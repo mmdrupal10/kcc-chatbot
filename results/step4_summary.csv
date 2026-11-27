@@ -1,0 +1,5 @@
+run,retrieval_acc,correctness,correct_calendar,correct_refusal,false_refusal,redirect_ok,halluc_all,halluc_answerable,halluc_unanswerable,avg_seconds,ungraded
+rag_basic_k4,0.713,0.699,0.111,0.875,0.098,0.0,0.128,0.168,0.05,4.398,0
+rag_basic_hybrid_c100_k8,0.909,0.734,0.167,0.775,0.007,0.0,0.158,0.161,0.05,4.639,0
+rag_basic_bm25_c100_k8,0.853,0.893,0.0,0.725,0.077,0.0,0.016,0.036,0.0,4.966,141
+rag_basic_embed_c100_k8,0.839,0.818,0.0,0.875,0.042,0.0,0.012,0.03,0.0,6.001,120
